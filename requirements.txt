@@ -1,0 +1,13 @@
+# This PC supplies CUDA PyTorch and the following packages in its Python installation.
+# facenet-pytorch is installed with --no-deps to retain working RTX 5090 CUDA support.
+aiohttp>=3.12
+numpy>=2.0
+opencv-python>=4.10
+pillow>=10
+portalocker>=3
+torch>=2.7
+torchvision>=0.22
+facenet-pytorch==2.6.0
+mediapipe==1.2.3
+absl-py
+sounddevice

@@ -1,0 +1,17 @@
+.venv/
+data/
+models/
+__pycache__/
+test-artifacts/
+*.log
+launcher-integration/
+install_launcher_integration.py
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+*.mp4
+*.mkv
+*.mov
+*.safetensors
+*.pt
